@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Añadir Alumno
+    </title>
+</head>
+<body>
+    <h3> Añadir Alumno</h3>
+    <form action="alumnos_form.php" method="post">
+        paterno <br>
+        <input type="text" name="txtpaterno" required> <br>  
+        materno <br>
+        <input type="text" name="txtmaterno" required> <br>
+        nombre <br>
+        <input type="text" name="txtnombre" required> <br>
+        numero documento <br>
+        <input type="text" name="txtdocumento"  maxlength="8" pattern="[0-9]{8}" required> <br>
+        fecha de nacimiento <br>
+        <input type="date" name="txtnacimiento" required> <br>
+        <input type="submit" >
+
+        
+    </form>
+    
+</body>
+</html>
